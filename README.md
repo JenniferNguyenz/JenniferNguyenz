@@ -1,16 +1,23 @@
-## Hi there 👋
+<h2 align="center">Jennifer Nguyễn's GitHub Stats</h2>
 
-<!--
-**JenniferNguyenz/JenniferNguyenz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JenniferNguyenz&show_icons=true&hide_title=true&hide_rank=false&theme=radical&bg_color=90,ff79c6,8be9fd&border_radius=10&title_color=ffffff&text_color=ffffff&icon_color=ffffff" width="450"/>
+</div>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JenniferNguyenz&layout=compact&theme=radical&bg_color=90,ff79c6,8be9fd&border_radius=10&title_color=ffffff&text_color=ffffff" width="350"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JenniferNguyenz&theme=github_dark" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Grade-A%2B-FF2D95?style=for-the-badge&logo=github&logoColor=white" />
+</div>
