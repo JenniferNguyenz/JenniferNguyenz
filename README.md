@@ -16,7 +16,7 @@
     -webkit-text-fill-color: transparent;
     display: inline-block;
   ">
-    I'm just an apprentice coder • she/her
+    I'm just an apprentice coder
   </span>
 </h2>
 
