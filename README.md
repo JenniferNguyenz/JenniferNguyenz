@@ -1,6 +1,12 @@
 <h2 align="center">Jennifer Nguyễn's GitHub Stats</h2>
 
 <div align="center">
+  <img src="https://media.giphy.com/media/Jl0P3fY9Pefjkd7Jjs/giphy.gif" width="300"/>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=JenniferNguyenz&show_icons=true&hide_title=true&hide_rank=false&theme=radical&bg_color=90,ff79c6,8be9fd&border_radius=10&title_color=ffffff&text_color=ffffff&icon_color=ffffff" width="450"/>
 </div>
 
