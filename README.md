@@ -5,7 +5,22 @@
 </div>
 
 <h2 align="center">Jennifer Nguyễn</h2>
-<p align="center"><b>I'm just an apprentice coder • she/her</b></p>
+
+<!-- Gradient Intro Text -->
+<h2 align="center">
+  <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="60">
+    <defs>
+      <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+    <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" 
+          font-size="28" font-weight="bold" fill="url(#grad)">
+      I'm just an apprentice coder • she/her
+    </text>
+  </svg>
+</h2>
 
 ---
 
