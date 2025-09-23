@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Header Gif -->
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDQ3OHdvN2Y3eTUzdTdjMHJyYmtxaXhwZTRrNGhoems5ZzZvdTNqYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/b7d8ZzxqGw4Gpt0qfY/giphy.gif" 
+  <img src="https://giffiles.alphacoders.com/183/183322.gif" 
        alt="header gif" style="max-width:100%;width:1080px;height:auto; border-radius:8px;" />
 </div>
 
