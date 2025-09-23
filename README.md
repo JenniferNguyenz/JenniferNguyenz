@@ -1,58 +1,54 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Profile</title>
-  <style>
-    body {
-      background: #0f0f0f;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 30px;
-    }
-    /* Avatar */
-    .avatar {
-      width: 150px;
-      border-radius: 50%;
-      margin-bottom: 20px;
-      border: 3px solid #fff;
-      box-shadow: 0 0 15px rgba(255,255,255,0.3);
-    }
-    /* Gradient animated text */
-    .gradient-text {
-      font-size: 28px;
-      font-weight: bold;
-      background: linear-gradient(270deg, #ff6a00, #ee0979, #00c6ff, #0072ff, #ff6a00);
-      background-size: 1000% 1000%;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: rainbow 10s ease infinite;
-      margin: 15px 0 30px 0;
-    }
-    @keyframes rainbow {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
-    }
-    /* Skill icons */
-    .icons img {
-      max-width: 100%;
-    }
-  </style>
-</head>
-<body>
+<div align="center">
+  <!-- Header Gif -->
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDQ3OHdvN2Y3eTUzdTdjMHJyYmtxaXhwZTRrNGhoems5ZzZvdTNqYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/b7d8ZzxqGw4Gpt0qfY/giphy.gif" 
+       alt="header gif" style="max-width:100%;width:1080px;height:auto; border-radius:8px;" />
+</div>
 
-  <!-- Avatar -->
-  <img src="b591b172-144c-4ca1-849a-d166afa00c04.png" alt="avatar" class="avatar">
+<h2 align="center">Jennifer Nguyễn</h2>
 
-  <!-- Gradient Text -->
-  <h2 class="gradient-text">I'm just an apprentice coder • she/her</h2>
+<!-- Gradient Intro Text -->
+<h2 align="center">
+  <span style="
+    font-size: 28px;
+    font-weight: bold;
+    background: linear-gradient(90deg, #a855f7, #06b6d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+  ">
+    I'm just an apprentice coder • she/her
+  </span>
+</h2>
 
-  <!-- Skill Icons -->
-  <div class="icons">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,nuxt,tailwind,bootstrap,php,laravel,java,spring,python,fastapi,django,cpp,cs,dotnet,nodejs,express,go,rust,kotlin,swift,ruby,rails,flutter,dart,androidstudio,apple,unity,unreal,blender,mysql,postgresql,mongodb,redis,firebase,supabase,sqlite,dynamodb,prisma,graphql,nginx,docker,kubernetes,jenkins,github,git,gitlab,bitbucket,vscode,visualstudio,eclipse,idea,figma,ps,ai,xd,notion,obsidian,ae,pr,discord,linux,windows,ubuntu,debian,arch,redhat&perline=12" alt="skills">
-  </div>
+---
 
-</body>
-</html>
+<!-- Skill Icons -->
+<h3 align="center">🚀 Languages & Tech</h3>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,js,python,css,html,nodejs" alt="skills" />
+  </a>
+</p>
+
+<!-- Tools -->
+<h3 align="center">🛠️ Tools I Use</h3>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=discord,github,idea,vscode,ps,ai" alt="tools" />
+  </a>
+</p>
+
+---
+
+<!-- Badges -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=JenniferNguyenz&color=blue" alt="profile views" />
+  <img src="https://img.shields.io/badge/Code%20Time-1,046%20hrs%20%2055%20mins-blue?style=flat-square" alt="code time"/>
+</div>
+
+---
+
+<!-- GitHub Stats -->
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JenniferNguyenz&show_icons=true&theme=tokyonight&border_radius=8" width="720" alt="github stats"/>
+</div>
