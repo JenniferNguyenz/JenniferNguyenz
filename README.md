@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/JenniferNguyenz">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=FF5733,FFC300,DAF7A6,33FFBD,3380FF,A855F7&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" alt="Typing SVG" />
   </a>
 </p>
 
