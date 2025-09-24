@@ -68,10 +68,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JenniferNguyenz&color=blueviolet&style=flat-square" alt="Profile Views" />
-</p>
-
 ---
 
 <p align="center">
