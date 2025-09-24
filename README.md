@@ -48,17 +48,20 @@
 
 ---
 
-## 📊 Stats
+## 📊 My GitHub Stats
 
-| 🔧 Metric | Value |
-|---|---|
-| Code Time | 1,066 hrs 55 mins |
-| Profile Views | 68 |
-| Lines of Code Written | 367,300 |
-| GitHub Storage Used | 1.7 MB |
-| Contributions in 2025 | 1,389 |
-| Public Repos | 84 |
-| Private Repos | 55 |
+<p align="center">
+  <a href="https://github.com/JenniferNguyenz">
+        <img src="https://github-readme-stats.vercel.app/api?username=JenniferNguyenz&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&rank_icon=github" alt="Jennifer's GitHub Stats" />
+  </a>
+  <a href="https://github.com/JenniferNguyenz">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JenniferNguyenz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=JenniferNguyenz&color=blueviolet&style=flat-square" alt="Profile Views" />
+</p>
 
 ---
 
