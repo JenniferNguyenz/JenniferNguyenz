@@ -48,9 +48,8 @@
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C066%20hrs%2055%20mins-blue)
-
 <p align="center">
+  <img src="http://img.shields.io/badge/Code%20Time-1%2C066%20hrs%2055%20mins-blue" alt="Code Time" />
   <img src="https://komarev.com/ghpvc/?username=JenniferNguyenz&color=blueviolet&style=flat-square" alt="Profile Views" />
 </p>
 
