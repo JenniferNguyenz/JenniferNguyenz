@@ -78,10 +78,6 @@
     <img src="https://wakatime.com/share/@Jenniferr/239cbf5f-2070-4e1e-aeea-28eb89ea3d70.svg" alt="WakaTime Stats" />
   </a>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JenniferNguyenz&color=blueviolet&style=flat-square" alt="Profile Views" />
-</p>
 ---
 
 ## 💡 Most Used Languages
