@@ -11,11 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/JenniferNguyenz">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=FF5733&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=FFC300&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=33FFBD&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=3380FF&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=FF1493&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" alt="Typing SVG" />
   </a>
 </p>
 
