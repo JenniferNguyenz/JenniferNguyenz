@@ -11,19 +11,14 @@
 
 <p align="center">
   <a href="https://github.com/JenniferNguyenz">
-    <img id="typing" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=FF5733&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=FF5733&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=FFC300&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=33FFBD&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=3380FF&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime" />
   </a>
 </p>
 
-<script>
-  const colors = ["FF5733", "FFC300", "DAF7A6", "33FFBD", "3380FF", "A855F7"];
-  let index = 0;
-  setInterval(() => {
-    document.getElementById("typing").src =
-      `https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=${colors[index]}&center=true&vCenter=true&width=700&lines=I'm+just+an+apprentice+coder+and+i+love+anime`;
-    index = (index + 1) % colors.length;
-  }, 4000); // đổi màu mỗi 4 giây
-</script>
 
 ---
 
