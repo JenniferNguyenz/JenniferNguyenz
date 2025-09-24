@@ -38,7 +38,7 @@
 
 ## 🛠 Skills
 
-![Tech Stack](https://skillicons.dev/icons?i=java,js,nodejs,py,react,css,html&theme=dark)
+![Tech Stack](https://skillicons.dev/icons?i=java,js,nodejs,py,react,css,html,kotlin&theme=dark)
 
 ---
 
