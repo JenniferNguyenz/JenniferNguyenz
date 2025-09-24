@@ -35,6 +35,18 @@
 
 ---
 
+## 💡 Most Used Languages
+
+```text
+Java         38 repos  ████████▓▒░░░░░░░░░░   30.40 %  
+Python       21 repos  ██████▒░░░░░░░░░     16.80 %  
+JavaScript    8 repos  █▓░░░░░░░░░░░░         06.40 %  
+Kotlin        5 repos  █░░░░░░░░░░░░░░        04.00 %  
+CSS           3 repos  ░░░░░░░░░░░░░░░        02.40 %  
+```
+
+---
+
 ## 🛠 Skills
 
 ![Tech Stack](https://skillicons.dev/icons?i=java,js,nodejs,py,react,css,html,kotlin&theme=dark)
@@ -78,19 +90,6 @@
     <img src="https://wakatime.com/share/@Jenniferr/239cbf5f-2070-4e1e-aeea-28eb89ea3d70.svg" alt="WakaTime Stats" />
   </a>
 </p>
----
-
-## 💡 Most Used Languages
-
-```text
-Java         38 repos  ████████▓▒░░░░░░░░░░   30.40 %  
-Python       21 repos  ██████▒░░░░░░░░░     16.80 %  
-JavaScript    8 repos  █▓░░░░░░░░░░░░         06.40 %  
-Kotlin        5 repos  █░░░░░░░░░░░░░░        04.00 %  
-CSS           3 repos  ░░░░░░░░░░░░░░░        02.40 %  
-```
-
----
 
 <p align="center">
   <b>Thank you for visiting!</b>
