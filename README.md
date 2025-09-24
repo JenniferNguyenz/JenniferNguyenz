@@ -42,6 +42,12 @@
 
 ---
 
+## 🛠 Skills
+
+![Tech Stack](https://skillicons.dev/icons?i=java,js,nodejs,py,react,html,css,vscode,visualstudio,idea,github,discord,ps,ai&theme=dark)
+
+---
+
 ## 📊 Stats
 
 | 🔧 Metric | Value |
