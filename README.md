@@ -77,9 +77,15 @@
 ---
 
 <p align="center">
+  <a href="https://github.com/JenniferNguyenz">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7" alt="Productive Time" />
+  </a>
+</p>
 
-    <img src="https://wakatime.com/share/@Jenniferr/f857cea2-f08f-4eb8-b1e7-7dc4b0be2dd4.svg" alt="WakaTime Languages Stats" />
+<p align="center">
+  <a href="https://wakatime.com/@Jenniferr">
+    <img src="https://wakatime.com/share/@Jenniferr/239cbf5f-2070-4e1e-aeea-28eb89ea3d70.svg" alt="WakaTime Stats" />
+  </a>
 </p>
 
 ---
