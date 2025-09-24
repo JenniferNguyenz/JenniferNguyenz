@@ -75,10 +75,6 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/JenniferNguyenz">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7" alt="Productive Time" />
-  </a>
-</p>
 
 <p align="center">
   <a href="https://wakatime.com/@Jenniferr">
