@@ -1,19 +1,3 @@
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C066%20hrs%2055%20mins-blue)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-68-blue)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-367.3%20thousand%20lines%20of%20code-blue)
-
-**🐱 My GitHub Data** 
-
-> 📦 1.7 MB Used in GitHub's Storage 
- > 
-> 🏆 1,389 Contributions in the Year 2025
- > 
-
-
 <p align="center">
   <img src="https://giffiles.alphacoders.com/183/183322.gif" alt="header gif" width="100%" style="border-radius:8px; margin-bottom:12px;" />
 </p>
@@ -62,6 +46,20 @@
 ![Tech Stack](https://skillicons.dev/icons?i=vscode,visualstudio,idea,github,discord,ps,ai&theme=dark)
 
 ---
+
+<!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C066%20hrs%2055%20mins-blue)
+
+![Profile Views](http://img.shields.io/badge/Profile%20Views-68-blue)
+
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-367.3%20thousand%20lines%20of%20code-blue)
+
+**🐱 My GitHub Data** 
+
+> 📦 1.7 MB Used in GitHub's Storage 
+ > 
+> 🏆 1,389 Contributions in the Year 2025
+ > 
 
 ## 📊 My GitHub Stats
 
