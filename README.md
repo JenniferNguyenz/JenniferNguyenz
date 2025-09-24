@@ -30,7 +30,7 @@
 
 ## 📝 About Me
 
-- 🏫 Currently learning and growing in web development
+- 🏫 Currently learning and growing in development
 - 💡 Passionate about creativity, design, and new technologies
 - 🚀 Always exploring, learning, and sharing
 
