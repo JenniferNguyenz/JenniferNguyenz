@@ -15,48 +15,47 @@
 
 ---
 
-## 🚀 Languages & Tools
+## ⏱ Code Time  
+![Code Time](http://img.shields.io/badge/Code%20Time-1,066%20hrs%2055%20mins-blue)
+
+## 👀 Profile Views  
+![Profile Views](http://img.shields.io/badge/Profile%20Views-68-blue)
+
+## 💻 From Hello World I've Written  
+![Lines of Code](http://img.shields.io/badge/367.3%20thousand%20lines%20of%20code-blue)
+
+---
+
+## 📂 My GitHub Data  
+- 🗄️ 1.7 MB Used in GitHub's Storage  
+- 🔥 1,389 Contributions in the Year 2025  
+- 💼 Opted to Hire  
+- 📜 84 Public Repositories  
+- 🔒 55 Private Repositories  
+
+---
+
+## 🌅 I'm an Early 🐤
+![Commit Times](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7)
+
+---
+
+## 📅 I'm Most Productive on Wednesday
+![Commit Days](https://github-profile-summary-cards.vercel.app/api/cards/commit-per-day?username=JenniferNguyenz&theme=tokyonight)
+
+---
+
+## 📊 This Week I Spent My Time On  
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,js,python,css,html,nodejs,discord,github,idea,vscode,ps,ai" />
-  </a>
+  <img src="https://wakatime.com/share/@Jenniferr/832dec5c-7e0a-49ac-9cc1-65397b4b82a9.svg" alt="WakaTime stats" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JenniferNguyenz&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JenniferNguyenz&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JenniferNguyenz&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
----
-
-## 📈 Productivity
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7" alt="productive time" />
-</p>
-
----
-
-## ⏳ This Week I Spent My Time On
-<p align="center">
-  <img src="https://wakatime.com/share/@Jenniferr/52c16f60-5924-4e69-bbe3-37b1870fdee9.svg" alt="WakaTime weekly stats" />
-</p>
-
----
-
-## 🌐 Connect with me
-<p align="center">
-  <a href="https://github.com/JenniferNguyenz">
-    <img src="https://img.shields.io/github/followers/JenniferNguyenz?label=Follow&style=social" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/your-linkedin">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin" />
-  </a>
-</p>
+## 💡 I Mostly Code in TypeScript
+```text
+TypeScript   38 repos  ████████▓▒░░░░░░░░░░░░░░   30.40 % 
+Vue          21 repos  ██████▒░░░░░░░░░░░░░░░░░   16.80 % 
+JavaScript    8 repos  █▓░░░░░░░░░░░░░░░░░░░░░   06.40 % 
+Kotlin        4 repos  █▒░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+CSS           3 repos  ░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
