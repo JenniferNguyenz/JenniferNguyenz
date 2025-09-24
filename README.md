@@ -50,7 +50,9 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C066%20hrs%2055%20mins-blue)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-68-blue)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=JenniferNguyenz&color=blueviolet&style=flat-square" alt="Profile Views" />
+</p>
 
 **🐱 My GitHub Data** 
 
@@ -78,6 +80,9 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=JenniferNguyenz&color=blueviolet&style=flat-square" alt="Profile Views" />
+</p>
 ---
 
 ## 💡 Most Used Languages
