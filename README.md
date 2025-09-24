@@ -1,60 +1,71 @@
-<div align="center">
-	<!-- Header GIF -->
-	<img src="https://giffiles.alphacoders.com/183/183322.gif"
-			 alt="header gif" style="max-width:100%; width:1080px; height:auto; border-radius:8px; margin-bottom:12px;" />
-</div>
 
-<h1 align="center">Hi 👋, mình là Jennifer Nguyễn</h1>
 
-<!-- Typing SVG -->
 <p align="center">
-	<a href="https://github.com/JenniferNguyenz">
-		<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Mình+là+một+apprentice+coder;She%2FHer;Yêu+Coding+%26+Design" alt="Typing SVG" />
-	</a>
+  <img src="https://giffiles.alphacoders.com/183/183322.gif" alt="header gif" width="100%" style="border-radius:8px; margin-bottom:12px;" />
+</p>
+
+<h1 align="center">Jennifer Nguyễn</h1>
+<p align="center">
+  <samp>apprentice coder • UI/UX • She/Her</samp>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JenniferNguyenz">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=I'm+just+an+apprentice+coder;Love+Coding+%26+Design" alt="Typing SVG" />
+  </a>
 </p>
 
 ---
 
-## 📊 Thống kê nhanh
-| 🔧 Chỉ số | Giá trị |
+<p align="center">
+  <a href="https://wakatime.com/@Jenniferr">
+    <img src="https://wakatime.com/badge/user/832dec5c-7e0a-49ac-9cc1-65397b4b82a9.svg" alt="WakaTime Badge" />
+  </a>
+  <a href="https://github.com/JenniferNguyenz">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub Badge" />
+  </a>
+</p>
+
+---
+
+## 📝 About Me
+
+- 🏫 Currently learning and growing in web development
+- 💡 Passionate about creativity, design, and new technologies
+- 🚀 Always exploring, learning, and sharing
+
+---
+
+## 🛠 Skills
+
+![Tech Stack](https://skillicons.dev/icons?i=ts,vue,js,kotlin,css,nodejs,docker,aws&theme=dark)
+
+---
+
+## 📊 Stats
+
+| 🔧 Metric | Value |
 |---|---|
-| Thời gian code | 1,066 giờ 55 phút |
-| Lượt xem profile | 68 |
-| Số dòng code đã viết | 367,300 |
+| Code Time | 1,066 hrs 55 mins |
+| Profile Views | 68 |
+| Lines of Code Written | 367,300 |
+| GitHub Storage Used | 1.7 MB |
+| Contributions in 2025 | 1,389 |
+| Public Repos | 84 |
+| Private Repos | 55 |
 
 ---
 
-## 📂 Dữ liệu GitHub của mình
-- 🗄️ Đã dùng 1.7 MB dung lượng GitHub  
-- 🔥 1,389 lần đóng góp trong năm 2025  
-- 💼 Sẵn sàng nhận việc  
-- 📜 84 repository công khai  
-- 🔒 55 repository riêng tư  
-
----
-
-## 🌅 Mình thường code vào buổi sáng
 <p align="center">
-	<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7" alt="Thời gian code hiệu quả" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7" alt="Productive Time" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/commit-per-day?username=JenniferNguyenz&theme=tokyonight" alt="Commits by Day" />
+  <img src="https://wakatime.com/share/@Jenniferr/832dec5c-7e0a-49ac-9cc1-65397b4b82a9.svg" alt="WakaTime Weekly Stats" />
 </p>
 
 ---
 
-## 📅 Ngày năng suất nhất của mình là Thứ Tư
-<p align="center">
-	<img src="https://github-profile-summary-cards.vercel.app/api/cards/commit-per-day?username=JenniferNguyenz&theme=tokyonight" alt="Commit theo ngày" />
-</p>
+## 💡 Most Used Languages
 
----
-
-## ⏳ Tuần này mình đã làm gì?
-<p align="center">
-	<img src="https://wakatime.com/share/@Jenniferr/832dec5c-7e0a-49ac-9cc1-65397b4b82a9.svg" alt="Thống kê WakaTime tuần này" />
-</p>
-
----
-
-## 💡 Ngôn ngữ mình dùng nhiều nhất là TypeScript
 ```text
 TypeScript   38 repos  ████████▓▒░░░░░░░░░░   30.40 %  
 Vue          21 repos  ██████▒░░░░░░░░░     16.80 %  
@@ -62,3 +73,9 @@ JavaScript    8 repos  █▓░░░░░░░░░░░░         06.40 
 Kotlin        5 repos  █░░░░░░░░░░░░░░        04.00 %  
 CSS           3 repos  ░░░░░░░░░░░░░░░        02.40 %  
 ```
+
+---
+
+<p align="center">
+  <b>Thank you for visiting!</b>
+</p>
