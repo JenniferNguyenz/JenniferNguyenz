@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Header GIF -->
-  <img src="https://giffiles.alphacoders.com/183/183322.gif" 
+  <img src="https://giffiles.alphacoders.com/183/183322.gif"
        alt="header gif" style="max-width:100%; width:1080px; height:auto; border-radius:8px; margin-bottom:12px;" />
 </div>
 
@@ -15,47 +15,49 @@
 
 ---
 
-## ⏱ Code Time  
-![Code Time](http://img.shields.io/badge/Code%20Time-1,066%20hrs%2055%20mins-blue)
-
-## 👀 Profile Views  
-![Profile Views](http://img.shields.io/badge/Profile%20Views-68-blue)
-
-## 💻 From Hello World I've Written  
-![Lines of Code](http://img.shields.io/badge/367.3%20thousand%20lines%20of%20code-blue)
+## 📊 Quick Stats
+| 🔧 Metric | Value |
+|---|---|
+| Code Time | 1,066 hrs 55 mins |
+| Profile Views | 68 |
+| From Hello World I’ve Written | 367.3 thousand lines of code |
 
 ---
 
-## 📂 My GitHub Data  
-- 🗄️ 1.7 MB Used in GitHub's Storage  
-- 🔥 1,389 Contributions in the Year 2025  
+## 📂 My GitHub Data
+- 🗄️ 1.7 MB Used in GitHub’s Storage  
+- 🔥 1,389 Contributions in 2025  
 - 💼 Opted to Hire  
 - 📜 84 Public Repositories  
 - 🔒 55 Private Repositories  
 
 ---
 
-## 🌅 I'm an Early 🐤
-![Commit Times](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7)
-
----
-
-## 📅 I'm Most Productive on Wednesday
-![Commit Days](https://github-profile-summary-cards.vercel.app/api/cards/commit-per-day?username=JenniferNguyenz&theme=tokyonight)
-
----
-
-## 📊 This Week I Spent My Time On  
+## 🌅 I'm an Early  
 <p align="center">
-  <img src="https://wakatime.com/share/@Jenniferr/832dec5c-7e0a-49ac-9cc1-65397b4b82a9.svg" alt="WakaTime stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7" alt="Early commit times" />
 </p>
 
 ---
 
-## 💡 I Mostly Code in TypeScript
+## 📅 I'm Most Productive on Wednesday  
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/commit-per-day?username=JenniferNguyenz&theme=tokyonight" alt="Commit by day" />
+</p>
+
+---
+
+## ⏳ This Week I Spent My Time On  
+<p align="center">
+  <img src="https://wakatime.com/share/@Jenniferr/832dec5c-7e0a-49ac-9cc1-65397b4b82a9.svg" alt="WakaTime weekly stats" />
+</p>
+
+---
+
+## 💡 I Mostly Code in TypeScript  
 ```text
-TypeScript   38 repos  ████████▓▒░░░░░░░░░░░░░░   30.40 % 
-Vue          21 repos  ██████▒░░░░░░░░░░░░░░░░░   16.80 % 
-JavaScript    8 repos  █▓░░░░░░░░░░░░░░░░░░░░░   06.40 % 
-Kotlin        4 repos  █▒░░░░░░░░░░░░░░░░░░░░░   04.00 % 
-CSS           3 repos  ░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
+TypeScript   38 repos  ████████▓▒░░░░░░░░░░   30.40 %  
+Vue          21 repos  ██████▒░░░░░░░░░░     16.80 %  
+JavaScript    8 repos  █▓░░░░░░░░░░░░         06.40 %  
+Kotlin        5 repos  █░░░░░░░░░░░░░░        04.00 %  
+CSS           3 repos  ░░░░░░░░░░░░░░░        02.40 %  
