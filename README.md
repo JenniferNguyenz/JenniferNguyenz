@@ -66,9 +66,11 @@
 ---
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7" alt="Productive Time" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JenniferNguyenz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <img src="https://wakatime.com/share/@Jenniferr/832dec5c-7e0a-49ac-9cc1-65397b4b82a9.svg" alt="WakaTime Weekly Stats" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7" alt="Productive Time" />
+
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=JenniferNguyenz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+    <img src="https://wakatime.com/share/@Jenniferr/f857cea2-f08f-4eb8-b1e7-7dc4b0be2dd4.svg" alt="WakaTime Languages Stats" />
 </p>
 
 ---
