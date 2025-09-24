@@ -6,7 +6,7 @@
 
 <h1 align="center">Jennifer Nguyễn</h1>
 <p align="center">
-  <samp>apprentice coder • UI/UX • She/Her</samp>
+  <samp> I'm just an apprentice coder </samp>
 </p>
 
 <p align="center">
