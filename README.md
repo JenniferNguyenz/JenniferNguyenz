@@ -52,8 +52,6 @@
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-68-blue)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-367.3%20thousand%20lines%20of%20code-blue)
-
 **🐱 My GitHub Data** 
 
 > 📦 1.7 MB Used in GitHub's Storage 
