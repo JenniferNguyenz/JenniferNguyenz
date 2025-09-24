@@ -57,9 +57,7 @@
 **🐱 My GitHub Data** 
 
 > 📦 1.7 MB Used in GitHub's Storage 
- > 
-> 🏆 1,389 Contributions in the Year 2025
- > 
+ >
 
 ## 📊 My GitHub Stats
 
