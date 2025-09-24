@@ -49,8 +49,8 @@
 
 <!--START_SECTION:waka-->
 <p align="center">
-  <img src="http://img.shields.io/badge/Code%20Time-1%2C066%20hrs%2055%20mins-blue" alt="Code Time" />
-  <img src="https://komarev.com/ghpvc/?username=JenniferNguyenz&color=blueviolet&style=flat-square" alt="Profile Views" />
+  <img src="http://img.shields.io/badge/Code%20Time-1%2C066%20hrs%2055%20mins-blue?style=flat-square" alt="Code Time" height="100" />
+  <img src="https://komarev.com/ghpvc/?username=JenniferNguyenz&color=blueviolet&style=flat-square" alt="Profile Views" height="100" />
 </p>
 
 **🐱 My GitHub Data** 
