@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://wakatime.com/@Jenniferr">
-    <img src="https://wakatime.com/badge/user/832dec5c-7e0a-49ac-9cc1-65397b4b82a9.svg" alt="WakaTime Badge" />
+    <img src="https://wakatime.com/badge/@Jenniferr/832dec5c-7e0a-49ac-9cc1-65397b4b82a9.svg" alt="WakaTime Badge" />
   </a>
   <a href="https://github.com/JenniferNguyenz">
     <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub Badge" />
