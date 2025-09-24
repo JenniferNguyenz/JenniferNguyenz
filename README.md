@@ -1,54 +1,59 @@
 <div align="center">
-  <!-- Header Gif -->
-  <img src="https://giffiles.alphacoders.com/183/183322.gif" 
-       alt="header gif" style="max-width:100%;width:1080px;height:auto; border-radius:8px;" />
+  <!-- Header GIF -->
+  <img src="https://giffiles.alphacoders.com/183/183322.gif"
+       alt="header gif" style="max-width:100%;width:1080px;height:auto;border-radius:8px;margin-bottom:12px;" />
 </div>
 
-<h2 align="center">Jennifer Nguyễn</h2>
+<h1 align="center">Hi 👋, I'm Jennifer Nguyễn</h1>
 
-<!-- Gradient Intro Text -->
-<h2 align="center">
-  <span style="
-    font-size: 28px;
-    font-weight: bold;
-    background: linear-gradient(90deg, #a855f7, #06b6d4);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    display: inline-block;
-  ">
-    I'm just an apprentice coder
-  </span>
-</h2>
-
----
-
-<!-- Skill Icons -->
-<h3 align="center">🚀 Languages & Tech</h3>
+<!-- Typing SVG giống alexzvn -->
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,js,python,css,html,nodejs" alt="skills" />
-  </a>
-</p>
-
-<!-- Tools -->
-<h3 align="center">🛠️ Tools I Use</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=discord,github,idea,vscode,ps,ai" alt="tools" />
+  <a href="https://github.com/JenniferNguyenz">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=I'm+just+an+apprentice+coder;She%2FHer;Love+Coding+%26+Design" alt="Typing SVG" />
   </a>
 </p>
 
 ---
 
-<!-- Badges -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=JenniferNguyenz&color=blue" alt="profile views" />
-  <img src="https://img.shields.io/badge/Code%20Time-1,046%20hrs%20%2055%20mins-blue?style=flat-square" alt="code time"/>
-</div>
+## 🚀 Languages and Tools
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,js,python,css,html,nodejs,react,mysql,git" />
+  </a>
+</p>
 
 ---
 
-<!-- GitHub Stats -->
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JenniferNguyenz&show_icons=true&theme=tokyonight&border_radius=8" width="720" alt="github stats"/>
-</div>
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JenniferNguyenz&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JenniferNguyenz&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JenniferNguyenz&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
+
+## 📈 Productivity
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JenniferNguyenz&theme=tokyonight&utcOffset=7" alt="productive time" />
+</p>
+
+---
+
+## ⏳ This Week I Spent My Time On
+<p align="center">
+  <!-- Nếu có tài khoản WakaTime, thay link dưới bằng link share của bạn -->
+  <img src="https://wakatime.com/share/@YOUR_WAKATIME_ID/weekly-summary.png" alt="WakaTime weekly stats" />
+</p>
+
+---
+
+## 🌐 Connect with me
+<p align="center">
+  <a href="https://github.com/JenniferNguyenz">
+    <img src="https://img.shields.io/github/followers/JenniferNguyenz?label=Follow&style=social" />
+  </a>
+</p>
