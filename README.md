@@ -6,12 +6,12 @@
 
 <h1 align="center">Jennifer Nguyễn</h1>
 <p align="center">
-  <samp> I'm just an apprentice coder </samp>
+  <samp> You can call me Jennifer </samp>
 </p>
 
 <p align="center">
   <a href="https://github.com/JenniferNguyenz">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=I'm+just+an+apprentice+coder;Love+Coding+%26+Design" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=I'm+just+an+apprentice+coder+and+i+love+anime" alt="Typing SVG" />
   </a>
 </p>
 
