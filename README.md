@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://media1.tenor.com/m/NU-qNSGdB_4AAAAd/sealyx-alya-sometimes-hides-her-feelings-in-russian.gif" alt="Sealyx Alya GIF" width="100%" style="border-radius:8px; margin-bottom:12px;" />
-</p>****
+</p>
 
 <h1 align="center">Jennifer Nguyễn</h1>
 <p align="center">
