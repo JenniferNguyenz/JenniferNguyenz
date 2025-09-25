@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://giffiles.alphacoders.com/221/221688.gif" alt="header gif" width="100%" style="border-radius:8px; margin-bottom:12px;" />
+  <img src="https://ibb.co/G4bWdncB" alt="header gif" width="100%" style="border-radius:8px; margin-bottom:12px;" />
 </p>
 
 <h1 align="center">Jennifer Nguyễn</h1>
