@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://s5.ezgif.com/tmp/ezgif-523ee2a0432302.gif" alt="Violet GIF" width="100%" />
+  <img src="https://files.catbox.moe/1xajvf.gif" alt="GIF mô tả" width="100%" style="border-radius:8px; margin-bottom:12px;" />
 </p>
 
 <h1 align="center">Jennifer Nguyễn</h1>
