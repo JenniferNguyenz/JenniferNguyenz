@@ -86,8 +86,6 @@ Kotlin      2 repos  █░░░░░░░░░░░░░░░░░░�
 ---
 
 <p align="center">
-
-<p align="center">
   <a href="https://github.com/JenniferNguyenz">
     <img src="https://readme-typing-svg.herokuapp.com?font=Great+Vibes&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Thank+you+for+visiting!" alt="Typing SVG" />
   </a>
