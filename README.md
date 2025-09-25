@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://d3v5mrcg9cc5a5.cloudfront.net/4pjqe%2Fpreview%2F71231461%2Fmain_full.gif?response-content-disposition=inline%3Bfilename%3D%22main_full.gif%22%3B&response-content-type=image%2Fgif&Expires=1758799032&Signature=PuRSQxFIOXkcGLM29DcihH5vBWJ~Phr65DhuGaW8jmoGKTyqm12boURVHD-DoppNcnX3CkGhrKsYocliPjSVjs2UUUmrp6j6CyAa9~pyYjQDoOc3Tq8Ys5nxZrntTgFm5EFL3CAn7hP-8QMqjchd7RaqKfCHFHXqygu52L4JEi1SEKTu4WrouxPHluPns3IoUN1HtssBPdhmITjAX7ot6NvokZ7CGvN-5bCilCreBL9B~288K5gFkH-TZVkF7HBISMlH4aEHgOJ~eiKY1ZWHvgft60qOJZgetSvJX9yvTLyTaLP-dT5JCsklEDL-ptXVCDJt0ywGwSJ3jHy7cJuN9Q__&Key-Pair-Id=APKAJT5WQLLEOADKLHBQ" alt="header gif" width="100%" style="border-radius:8px; margin-bottom:12px;" />
+  <img src="https://gifyu.com/image/bwxu0" alt="header gif" width="100%" style="border-radius:8px; margin-bottom:12px;" />
 </p>
 
 <h1 align="center">Jennifer Nguyễn</h1>
