@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://files.catbox.moe/1xajvf.gif" alt="GIF mô tả" width="100%" style="border-radius:8px; margin-bottom:12px;" />
+  <img src="https://s14.gifyu.com/images/bwxrs.gif" alt="GIF mô tả" width="100%" style="border-radius:8px; margin-bottom:12px;" />
 </p>
 
 <h1 align="center">Jennifer Nguyễn</h1>
