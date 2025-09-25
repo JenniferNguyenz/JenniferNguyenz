@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://jumpshare.com/share/WLyxGCvE2bSXSMkYMShI" alt="header gif" width="100%" style="border-radius:8px; margin-bottom:12px;" />
+  <img src="https://jumpshare.com/share/WLyxGCvE2bSXSMkYMShI?b=wEJ03JHfq2cP9pAe3aVA" alt="header gif" width="100%" style="border-radius:8px; margin-bottom:12px;" />
 </p>
 
 <h1 align="center">Jennifer Nguyễn</h1>
