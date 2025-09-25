@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.postimg.cc/wjwjs7LD/violet-3-1-1-compressed.gif" alt="Violet GIF" width="100%" />
+  <img src="[https://i.postimg.cc/wjwjs7LD/violet-3-1-1-compressed.gi](https://s5.ezgif.com/tmp/ezgif-523ee2a0432302.gif)f" alt="Violet GIF" width="100%" />
 </p>
 
 <h1 align="center">Jennifer Nguyễn</h1>
