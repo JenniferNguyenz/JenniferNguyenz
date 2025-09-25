@@ -88,8 +88,8 @@ Kotlin      2 repos  █░░░░░░░░░░░░░░░░░░�
 <p align="center">
 
 <p align="center">
-  <a href="https://wakatime.com/@Jenniferr">
-    <img src="https://wakatime.com/share/@Jenniferr/239cbf5f-2070-4e1e-aeea-28eb89ea3d70.svg" alt="WakaTime Stats" />
+  <a href="https://github.com/JenniferNguyenz">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Great+Vibes&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Thank+you+for+visiting!" alt="Typing SVG" />
   </a>
 </p>
 
