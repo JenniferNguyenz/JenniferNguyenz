@@ -1,4 +1,6 @@
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/ZpkBfGWt/violet-3.gif" alt="violet-3" border="0"></a>
+<p align="center">
+  <img src="https://i.ibb.co/ZpkBfGWt/violet-3.gif" alt="header gif" width="100%" style="border-radius:8px; margin-bottom:12px;" />
+</p>
 
 <h1 align="center">Jennifer Nguyễn</h1>
 <p align="center">
